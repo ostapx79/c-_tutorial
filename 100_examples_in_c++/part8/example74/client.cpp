@@ -1,9 +1,11 @@
+#include <signal.h>
 #include <csignal>
 #include <cstdlib>
 #include <ctime>
 #include <iostream>
 #include <string>
 #include <unistd.h>
+#include "TCPClient.h"
 
 TCPClient tcp;
 
