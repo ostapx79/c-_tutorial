@@ -1,12 +1,14 @@
 #include <iostream>
+#include <iterator>
 
 int main(void) {
 
     int array[10] = {
         0, 1, 2, 3, 4, 6, 7, 8, 9, 10
     };
+    size_t len = std::size(array);
     int left_l = 0;
-    int right_r = 10;
+    int right_r = len;
     int middle = 0;
     int number = 0;
     bool bsearch = true;
