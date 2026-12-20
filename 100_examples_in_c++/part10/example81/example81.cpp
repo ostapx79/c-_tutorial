@@ -14,7 +14,7 @@ void llist_print(void);
 
 int main() {
     const int MAX = 10;
-    struct lnode *newnode = NULL;
+    struct lnode *newnode = nullptr;
 
     for (int i = 0; i < MAX; i++) {
         llist_add(&newnode, (rand() % 100));
@@ -33,11 +33,11 @@ int main() {
 void llist_add(struct lnode **q, int num) {
     struct lnode *temp;
     temp = *q;
-    if(*q == NULL) {
+    if(*q == nullptr) {
         *q = malloc(sizeof(struct lnode));
         temp = *q;
     } else {
-        while (temp->next != NULL) {
+        while (temp->next != nullptr) {
             temp = temp->next;
         }
 
@@ -46,12 +46,12 @@ void llist_add(struct lnode **q, int num) {
     }
 
     temp->data = num;
-    temp->next = NULL;
+    temp->next = nullptr;
 }
 
 void llist_print(void) {
     visit = head;
-    while (visit != NULL) {
+    while (visit != nullptr) {
         std::cout << visit->data << " ";
         visit = visit->next;
     }
@@ -59,17 +59,17 @@ void llist_print(void) {
 }
 
 void llist_selection_sort(void) {
-    struct lnode *a = NULL;
-    struct lnode *b = NULL;
-    struct lnode *c = NULL;
-    struct lnode *d = NULL;
-    struct lnode *tmp = NULL;
+    struct lnode *a = nullptr;
+    struct lnode *b = nullptr;
+    struct lnode *c = nullptr;
+    struct lnode *d = nullptr;
+    struct lnode *tmp = nullptr;
 
     a = c = head;
 
-    while (a->next != NULL) {
+    while (a->next != nullptr) {
         d = b = a->next;
-        while (b != NULL) {
+        while (b != nullptr) {
             if (a->data > b->data) {
                 if (a->next == b) {
                     if (a == head) {
